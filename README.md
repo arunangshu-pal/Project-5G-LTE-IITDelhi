@@ -22,7 +22,7 @@ Ookla's Speedtest CLI: https://www.speedtest.net/apps/cli
 
 Although you may install any GNU/Linux distribution of your choice on your Raspberry Pi computer, we recommend the Debian 13-based Raspberry Pi OS, the same system that we have used.
 
-Set the admin user of the Raspberry Pi system as "rpadmin" as our script assumes that "rpadmin" is the admin user with which the system boots by default. If the username is different, replace "rpadmin" with the correct username in the scripts of RPiPackage.
+Set the admin user of the Raspberry Pi system as "rpadmin" as our scripts assume that "rpadmin" is the admin user with which the system boots by default. If the username is different, replace "rpadmin" with the correct username in the scripts of RPiPackage.
 
 Follow the steps below to create the experimental setup in a Raspberry Pi computer after you have satisfied the above requirements, i.e. after you have installed both NDT and Speedtest CLI on Raspberry Pi OS in a Raspberry Pi computer.
 
